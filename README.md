@@ -39,6 +39,7 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br/>
 ![AI / LLM tooling](https://img.shields.io/badge/AI%20%2F%20LLM%20tooling-412991?style=for-the-badge)
 
 ## GitHub
@@ -46,21 +47,17 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&theme=default" />
-  <img alt="Subin Ninan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&theme=default" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&hide_rank=true&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&hide_rank=true&theme=default" />
+  <img alt="Subin Ninan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=subininan&show_icons=true&hide_border=true&hide_rank=true&theme=default" />
 </picture>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=subininan&hide_border=true&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=subininan&hide_border=true&theme=default" />
   <img alt="Subin Ninan's GitHub streak" src="https://streak-stats.demolab.com/?user=subininan&hide_border=true&theme=default" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=subininan&layout=compact&hide_border=true&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=subininan&layout=compact&hide_border=true&theme=default" />
-  <img alt="Subin Ninan's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subininan&layout=compact&hide_border=true&theme=default" />
 </picture>
 
 </div>
