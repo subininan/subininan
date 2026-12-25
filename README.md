@@ -18,16 +18,18 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 
 - Project Lead at **HCLTech** since 2016, supporting .NET web applications for a large global restaurant company
 - AI engineer interested in AI, agents, and developer tools
-- Based in Ghaziabad / Delhi NCR, India; from Kerala
+- Based in Delhi NCR, India; from Kerala
 - Ask me about **C#** and **ASP.NET**
-- Preparing for the **CCA-F** certification in 2027
 - Open to interesting roles
 
-## Currently working on
+## Personal Projects
 
-- **Secure Folder** — in progress
-- **Smart Wallet** — in progress
-- **Agent Memory** — in progress
+- **Secure Folder**
+- **Smart Wallet**
+- **Agent Memory**
+- **EchoDash**
+- **EchoBot**
+- **EchoDash MCP**
 
 ## Tech stack
 
@@ -66,4 +68,4 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 
 - GitHub: [github.com/subininan](https://github.com/subininan)
 - X: [x.com/Subin201321](https://x.com/Subin201321)
-- Website: [subisoft.net](https://subisoft.net)
+- Website: [subisoft.net](https://subisoft.net/me)
