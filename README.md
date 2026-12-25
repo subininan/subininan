@@ -9,7 +9,7 @@ Ghaziabad / Delhi NCR, India · From Kerala
 I go by Subi. I lead .NET web application work and spend my spare time on AI, agents, and developer tools.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subininan)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Subin201321)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SubiNinan)
 [![Website](https://img.shields.io/badge/subisoft.net-0A66C2?style=for-the-badge)](https://subisoft.net)
 
 </div>
@@ -67,5 +67,5 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 ## Connect
 
 - GitHub: [github.com/subininan](https://github.com/subininan)
-- X: [x.com/Subin201321](https://x.com/Subin201321)
-- Website: [subisoft.net](https://subisoft.net/me)
+- X: [x.com/SubiNinan](https://x.com/SubiNinan)
+- Portfolio/Website: [subisoft.cloud](https://subisoft.cloud)
