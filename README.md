@@ -68,4 +68,4 @@ I go by Subi. I lead .NET web application work and spend my spare time on AI, ag
 
 - GitHub: [github.com/subininan](https://github.com/subininan)
 - X: [x.com/SubiNinan](https://x.com/SubiNinan)
-- Portfolio/Website: [subisoft.cloud](https://subisoft.cloud)
+- Portfolio/Website: [subin.subisoft.net](https://subin.subisoft.net)
